@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Downloaded automatically on first run
+models/
+
+# Private: result photos of real people
+*_result.jpg
